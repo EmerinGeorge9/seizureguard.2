@@ -1,0 +1,27 @@
+# Seizure Detection Monitoring System
+This project implements a React application that leverages webcam input and `face-api.js` to detect visual markers of potential seizure risks in real-time.
+
+## Goal
+The primary objective of this recent update was to improve the detection of prolonged staring or unresponsiveness (common absence seizure markers), and implement an urgent interaction overlay to verify patient consciousness when high risk is triggered.
+
+## Changes Implemented
+
+### 1. Robust Unresponsive/Staring Detection
+*   **Refactored Stillness Logic**: The previous freezing tracking was susceptible to resetting due to camera jitters, rendering anomalies, or React `setInterval` staleness.
+*   **State Persistence**: Converted tracking variables logic to utilize `useRef` hooks within the React components, mathematically ensuring the timers do not accidentally restart on re-renders.
+*   **Forgiving Movement Thresholds**: The logic was expanded to inherently permit very slight, unavoidable sub-pixel micro-movements of a person's head box and still maintain the 10-second Unresponsive timer, rather than resetting at the slightest pixel shift.
+
+### 2. Immediate High-Risk Status
+*   When a user remains still and maintains a prolonged stare without blinking for exactly 10 full seconds, the [LiveDetection](file:///c:/Users/maria/Desktop/mini/p2,ori/LiveDetection.jsx#4-447) engine forces the Seizure Risk score immediately to **100%**.
+
+### 3. "Are you okay?" Emergency Responsive Overlay
+*   **Re-targeted from Moderate Risk**: Originally placed at Moderate Risk levels, the interaction requirement is now rightfully elevated to only trigger on **High Risk** (>75% risk).
+*   **Popup UI**: An obstructive red alert overlay is dynamically rendered onto the screen. This UI completely locks the screen focus and flashes a warning, requiring immediate action.
+*   **Audio/Voice Alarms**:
+    *   Simultaneously begins a loud, repeating alerting `beep_tune` audio loop alongside the original Bugle emergency alarm.
+    *   Systematically executes the `SpeechSynthesisUtterance` browser API, vocalizing one of two warnings based on the cause: *"Warning. Prolonged staring detected. Are you responsive?"* or *"High risk detected. Are you okay?"* depending on the triggered behavior.
+*   **Mandatory Dismissal**: The user must acknowledge and explicitly depress the green **"YES, I AM OKAY"** override button in the UI for the risk timers to drop back to 10% base and dismiss the dual alarms.
+
+## Next Steps
+*   Integrate actual Server-Side configurations to text/call the real emergency contacts using Twilio or a similar service, as it currently simulates the SMS send times in the event log.
+*   Incorporate real EEG data mapping if available rather than the simulated frontend visualizer chart.

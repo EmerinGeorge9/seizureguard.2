@@ -1,0 +1,67 @@
+[
+    {
+        "id": 1,
+        "timestamp": "2026-03-15T23:33:56.802862",
+        "risk_score": 75.76923076923076,
+        "behavior": "Staring / Freezing",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": false,
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 2,
+        "timestamp": "2026-03-15T23:33:56.917785",
+        "risk_score": 79.23076923076924,
+        "behavior": "Staring / Freezing",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": false,
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 3,
+        "timestamp": "2026-03-15T23:34:31.427028",
+        "risk_score": 76.34615384615384,
+        "behavior": "Normal",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": true,
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 4,
+        "timestamp": "2026-03-16T10:16:01.361153",
+        "risk_score": 95.76923076923076,
+        "behavior": "Staring / Freezing",
+        "dominant_emotion": "happy",
+        "blink_count": 9,
+        "lip_smacking": true,
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 5,
+        "timestamp": "2026-03-16T10:24:45.828435",
+        "risk_score": 75,
+        "behavior": "Normal",
+        "dominant_emotion": "sad",
+        "blink_count": 0,
+        "lip_smacking": false,
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 70
+        }
+    }
+]

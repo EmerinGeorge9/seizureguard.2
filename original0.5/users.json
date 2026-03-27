@@ -1,0 +1,26 @@
+{
+    "test@example.com": {
+        "name": "Test User",
+        "password": "scrypt:32768:8:1$iQ3Yh16Oi12c3wB7$7d85855944488d1134b475ffff7c41e892ee05fb141174316c6ecf3420589aec08d70c6eb9a9179697a1802a082b9c1e9b19e6b43a03857e1f82d699bbb6790d"
+    },
+    "joe@my.com": {
+        "name": "Joe johnson",
+        "password": "scrypt:32768:8:1$e2zrI3GpUx93Qjgo$9cc1413d76ffccb4bdbb25ef61a6a89b8fb727882c6cadcfa69385f26acdc58f4404516b6a4c9250b6c4e784b9bf7cb72dae4f2e6ec367e44914b81b70c9ba94"
+    },
+    "rty34@123": {
+        "name": "cisna",
+        "password": "scrypt:32768:8:1$oFYSIxi4wOUAhqYT$79e0290f0f8279ebfd504622dc05addd49ecd623b4305a12eb799aa0cea3985a6ae7ff7cc11eb0d1446249a4143c5f37d4586e22c98dfb1e7b41be9f8694f13d"
+    },
+    "joe@gmail.com": {
+        "name": "joe johnson",
+        "password": "scrypt:32768:8:1$va8gJIDAeF3v0bkE$5e76ceb800e019a1ef4b9b6f8ad5aafedbb08a408d6954755c7864c9e3664704773c260f6e43cb2a5e280df94fcb3997df80ad498d3074ab2cefba32575a6e8d"
+    },
+    "antony@123": {
+        "name": "antony",
+        "password": "scrypt:32768:8:1$OGMasmKZnQyhcBf1$0396bf4fd19170d62445004679c3c69ad5877d109f01d1298d94b101bb9a75f8b0a0192ccd91b6ce7a2db4674f8edaf26bcceea066c8052d7fdf43e97d508c30"
+    },
+    "ma@gmail.com": {
+        "name": "mariatt",
+        "password": "scrypt:32768:8:1$iPxiQbvaaS8NKL0G$fa0de345a8c66763fdde7c88af9243560acbf5b7f0b8e380a04661c07a4cbee7f765f6c2b73afa87a14bfc51baa0b4db06094bff7721f0be8453b7c7209b47d4"
+    }
+}

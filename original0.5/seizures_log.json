@@ -1,0 +1,665 @@
+[
+    {
+        "id": 1,
+        "timestamp": "2026-03-27T00:53:47.097571",
+        "risk_score": 75,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": false,
+        "location": {
+            "lat": 10.053804326923077,
+            "lon": 76.38010696153847
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 2,
+        "timestamp": "2026-03-27T00:53:51.354375",
+        "risk_score": 75,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": false,
+        "location": {
+            "lat": 10.053804326923077,
+            "lon": 76.38010696153847
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 3,
+        "timestamp": "2026-03-27T00:53:51.976824",
+        "risk_score": 75,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": false,
+        "location": {
+            "lat": 10.053804326923077,
+            "lon": 76.38010696153847
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 4,
+        "timestamp": "2026-03-27T00:53:55.787656",
+        "risk_score": 75,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": false,
+        "location": {
+            "lat": 10.053804326923077,
+            "lon": 76.38010696153847
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 5,
+        "timestamp": "2026-03-27T01:00:04.819790",
+        "risk_score": 50.769230769230774,
+        "behavior": "Normal",
+        "dominant_emotion": "sad",
+        "blink_count": 0,
+        "lip_smacking": false,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 70
+        }
+    },
+    {
+        "id": 6,
+        "timestamp": "2026-03-27T01:00:04.881174",
+        "risk_score": 34.230769230769226,
+        "behavior": "Normal",
+        "dominant_emotion": null,
+        "blink_count": null,
+        "lip_smacking": false,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "absence",
+            "confidence_score": 20
+        }
+    },
+    {
+        "id": 7,
+        "timestamp": "2026-03-27T01:03:58.590219",
+        "risk_score": 53.84615384615385,
+        "behavior": "Normal",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": true,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 8,
+        "timestamp": "2026-03-27T01:04:03.834648",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": false,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 9,
+        "timestamp": "2026-03-27T01:04:04.098611",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": true,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 10,
+        "timestamp": "2026-03-27T01:04:04.437267",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": true,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 11,
+        "timestamp": "2026-03-27T01:04:05.231810",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": true,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 12,
+        "timestamp": "2026-03-27T01:04:06.269259",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": true,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 13,
+        "timestamp": "2026-03-27T01:04:06.783410",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": true,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 14,
+        "timestamp": "2026-03-27T01:04:12.808738",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": true,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 15,
+        "timestamp": "2026-03-27T01:04:14.518334",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": true,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 16,
+        "timestamp": "2026-03-27T01:04:14.608402",
+        "risk_score": 46.92307692307692,
+        "behavior": "Normal",
+        "dominant_emotion": "neutral",
+        "blink_count": 1,
+        "lip_smacking": true,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 17,
+        "timestamp": "2026-03-27T01:04:14.956501",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": false,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 18,
+        "timestamp": "2026-03-27T01:04:15.446941",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": false,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 19,
+        "timestamp": "2026-03-27T01:04:21.421585",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": true,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 20,
+        "timestamp": "2026-03-27T01:04:22.662412",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": true,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 21,
+        "timestamp": "2026-03-27T01:04:22.824423",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "sad",
+        "blink_count": 0,
+        "lip_smacking": true,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 90
+        }
+    },
+    {
+        "id": 22,
+        "timestamp": "2026-03-27T01:04:23.664269",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "sad",
+        "blink_count": 0,
+        "lip_smacking": true,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 90
+        }
+    },
+    {
+        "id": 23,
+        "timestamp": "2026-03-27T01:04:24.551084",
+        "risk_score": 10,
+        "behavior": "Normal",
+        "dominant_emotion": null,
+        "blink_count": null,
+        "lip_smacking": false,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "absence",
+            "confidence_score": 20
+        }
+    },
+    {
+        "id": 24,
+        "timestamp": "2026-03-27T01:04:27.956475",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 1,
+        "lip_smacking": false,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 25,
+        "timestamp": "2026-03-27T01:04:28.150741",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 1,
+        "lip_smacking": false,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 26,
+        "timestamp": "2026-03-27T01:04:29.442625",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 1,
+        "lip_smacking": false,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 27,
+        "timestamp": "2026-03-27T01:55:31.045023",
+        "risk_score": 40,
+        "behavior": "Normal",
+        "dominant_emotion": "neutral",
+        "blink_count": 1,
+        "lip_smacking": true,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 28,
+        "timestamp": "2026-03-27T01:55:31.115546",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 1,
+        "lip_smacking": true,
+        "location": {
+            "lat": 10.053804141935684,
+            "lon": 76.38010887685938
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 29,
+        "timestamp": "2026-03-27T01:56:27.339747",
+        "risk_score": 41.15384615384615,
+        "behavior": "Normal",
+        "dominant_emotion": "neutral",
+        "blink_count": 0,
+        "lip_smacking": false,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 30,
+        "timestamp": "2026-03-27T02:07:24.271689",
+        "risk_score": 57.30769230769231,
+        "behavior": "Normal",
+        "dominant_emotion": "neutral",
+        "blink_count": 2,
+        "lip_smacking": true,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 31,
+        "timestamp": "2026-03-27T02:07:27.202164",
+        "risk_score": 30.76923076923077,
+        "behavior": "Normal",
+        "dominant_emotion": null,
+        "blink_count": null,
+        "lip_smacking": false,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "absence",
+            "confidence_score": 20
+        }
+    },
+    {
+        "id": 32,
+        "timestamp": "2026-03-27T02:07:29.017747",
+        "risk_score": 41.15384615384615,
+        "behavior": "Normal",
+        "dominant_emotion": "neutral",
+        "blink_count": 3,
+        "lip_smacking": false,
+        "location": {
+            "lat": null,
+            "lon": null
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 33,
+        "timestamp": "2026-03-27T02:07:34.522841",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 3,
+        "lip_smacking": false,
+        "location": {
+            "lat": 10.053803399317944,
+            "lon": 76.38011266783016
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 34,
+        "timestamp": "2026-03-27T02:07:34.780004",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 3,
+        "lip_smacking": false,
+        "location": {
+            "lat": 10.053803399317944,
+            "lon": 76.38011266783016
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 35,
+        "timestamp": "2026-03-27T02:07:35.200640",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 3,
+        "lip_smacking": false,
+        "location": {
+            "lat": 10.053803399317944,
+            "lon": 76.38011266783016
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 40
+        }
+    },
+    {
+        "id": 36,
+        "timestamp": "2026-03-27T02:07:35.929425",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 3,
+        "lip_smacking": true,
+        "location": {
+            "lat": 10.053803399317944,
+            "lon": 76.38011266783016
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 37,
+        "timestamp": "2026-03-27T02:07:36.422293",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 3,
+        "lip_smacking": true,
+        "location": {
+            "lat": 10.053803399317944,
+            "lon": 76.38011266783016
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 38,
+        "timestamp": "2026-03-27T02:07:36.977854",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 3,
+        "lip_smacking": true,
+        "location": {
+            "lat": 10.053803399317944,
+            "lon": 76.38011266783016
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    },
+    {
+        "id": 39,
+        "timestamp": "2026-03-27T02:07:49.903803",
+        "risk_score": 100,
+        "behavior": "Seizure Indicator: No Blinking (10s+)",
+        "dominant_emotion": "neutral",
+        "blink_count": 3,
+        "lip_smacking": true,
+        "location": {
+            "lat": 10.053803399317944,
+            "lon": 76.38011266783016
+        },
+        "dataset_correlation": {
+            "matched_pattern": "focal_aware",
+            "confidence_score": 60
+        }
+    }
+]

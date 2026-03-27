@@ -1,0 +1,46 @@
+# Backend Usage Guide
+
+The backend is built with **Flask** and is responsible for logging seizure events and correlating them with clinical patterns.
+
+## 1. How to "Get" (Start) the Backend
+
+If the backend is not already running, follow these steps:
+
+1.  **Open a Terminal** and navigate to the backend folder:
+    ```bash
+    cd c:\Users\Lenovo\Desktop\MiniProject\p2,ori\backend
+    ```
+2.  **Install Dependencies** (if not already done):
+    ```bash
+    pip install -r requirements.txt
+    ```
+3.  **Run the Server**:
+    ```bash
+    python app.py
+    ```
+    The backend will start at `http://localhost:5000`.
+
+## 2. How to Use the Backend
+
+### Automatic Data Logging
+The frontend ([LiveDetection.jsx](file:///c:/Users/Lenovo/Desktop/MiniProject/p2,ori/LiveDetection.jsx)) automatically sends data to the backend when a **High Risk** event occurs. 
+- It sends the risk score, behavior state, dominant emotion, blink count, and lip smacking status.
+- The backend then compares this against a **Clinical Symptom Dataset** to calculate a correlation score.
+
+### Viewing Saved Data
+You can view all logged seizure events directly in your browser or via a tool like Postman:
+
+- **Endpoint**: [http://localhost:5000/api/seizures](http://localhost:5000/api/seizures)
+- **Method**: `GET`
+- **Output**: A JSON list of all detected events.
+
+### Manual Data File
+All events are permanently saved in a JSON file on your computer:
+- **File**: [c:\Users\Lenovo\Desktop\MiniProject\p2,ori\backend\seizures_log.json](file:///Users/Lenovo/Desktop/MiniProject/p2,ori/backend/seizures_log.json)
+
+## API Endpoints Summary
+
+| Endpoint | Method | Description |
+| :--- | :--- | :--- |
+| `/api/log-seizure` | `POST` | Used by the frontend to save a detection event. |
+| `/api/seizures` | `GET` | Retrieve the history of all detected seizures. |
